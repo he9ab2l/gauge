@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>错题与复习 · 学习统计 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="stats" data-crumb="错题与复习" data-parent="学习统计">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="page-head">
+      <div>
+        <h1>错题与复习</h1>
+        <p>7 道待复习 · 3 道今日到期</p>
+      </div>
+      <button class="btn btn-primary">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        开始复习（3）
+      </button>
+    </div>
+
+    <section class="panel strip" style="margin-bottom:14px;padding:0">
+      <div><div class="hint">待复习</div><div class="metric">7</div><div class="sub warn">今日到期 3</div></div>
+      <div><div class="hint">错题本</div><div class="metric">5</div><div class="sub">按错误原因分组</div></div>
+      <div><div class="hint">已掌握</div><div class="metric">12</div><div class="sub ok">连续 2 次答对</div></div>
+      <div><div class="hint">平均熟练度</div><div class="metric">64%</div><div class="sub">较上期 +6%</div></div>
+    </section>
+
+    <div class="two-col">
+      <div>
+        <div class="tabs" style="margin-bottom:12px">
+          <button class="tab" aria-selected="true">待复习 <span class="n">7</span></button>
+          <button class="tab">错题本 <span class="n">5</span></button>
+          <button class="tab">复习记录 <span class="n">24</span></button>
+        </div>
+        <section class="panel" style="padding:0;overflow:hidden">
+          <div class="qrow head"><span></span><span>题号</span><span>题目</span><span>错误原因</span><span>上次</span><span style="text-align:right">熟练度</span><span style="text-align:right">下次复习</span></div>
+          <div class="qrow"><span class="done-ico" style="color:var(--warn)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></span><span class="qid">34</span><span class="qtitle"><a href="problem.html">首尾位置</a></span><span class="qtags"><i class="tag">边界</i></span><span class="pass">3 天前</span><span class="pass" style="text-align:right">45%</span><span class="pass" style="text-align:right;color:var(--warn)">今天</span></div>
+          <div class="qrow"><span class="done-ico" style="color:var(--warn)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></span><span class="qid">4</span><span class="qtitle"><a href="problem.html">两个正序数组的中位数</a></span><span class="qtags"><i class="tag">思路</i></span><span class="pass">3 天前</span><span class="pass" style="text-align:right">20%</span><span class="pass" style="text-align:right;color:var(--warn)">今天</span></div>
+          <div class="qrow"><span class="done-ico" style="color:var(--warn)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></span><span class="qid">875</span><span class="qtitle"><a href="problem.html">爱吃香蕉的珂珂</a></span><span class="qtags"><i class="tag">二分答案</i></span><span class="pass">2 天前</span><span class="pass" style="text-align:right">38%</span><span class="pass" style="text-align:right;color:var(--warn)">今天</span></div>
+          <div class="qrow"><span class="todo-ico"></span><span class="qid">153</span><span class="qtitle"><a href="problem.html">旋转数组最小值</a></span><span class="qtags"><i class="tag">边界</i></span><span class="pass">4 天前</span><span class="pass" style="text-align:right">52%</span><span class="pass" style="text-align:right">明天</span></div>
+          <div class="qrow"><span class="todo-ico"></span><span class="qid">33</span><span class="qtitle"><a href="problem.html">搜索旋转排序数组</a></span><span class="qtags"><i class="tag">边界</i></span><span class="pass">5 天前</span><span class="pass" style="text-align:right">58%</span><span class="pass" style="text-align:right">明天</span></div>
+          <div class="qrow"><span class="todo-ico"></span><span class="qid">200</span><span class="qtitle"><a href="problem.html">岛屿数量</a></span><span class="qtags"><i class="tag">搜索</i></span><span class="pass">上周</span><span class="pass" style="text-align:right">67%</span><span class="pass" style="text-align:right">12-08</span></div>
+          <div class="pager"><span>第 1–6 条，共 7 条</span><nav><a href="#" aria-current="page">1</a><a href="#">2</a></nav></div>
+        </section>
+      </div>
+
+      <aside style="display:flex;flex-direction:column;gap:14px">
+        <section class="panel side-card">
+          <h3>错误原因分布</h3>
+          <div class="hbar" style="grid-template-columns:64px minmax(0,1fr) 26px;margin-bottom:9px"><span class="lab">边界</span><div class="bar"><i style="width:60%"></i></div><span class="val">3</span></div>
+          <div class="hbar" style="grid-template-columns:64px minmax(0,1fr) 26px;margin-bottom:9px"><span class="lab">思路</span><div class="bar"><i style="width:20%"></i></div><span class="val">1</span></div>
+          <div class="hbar" style="grid-template-columns:64px minmax(0,1fr) 26px;margin-bottom:9px"><span class="lab">二分答案</span><div class="bar"><i style="width:20%"></i></div><span class="val">1</span></div>
+          <div class="hbar" style="grid-template-columns:64px minmax(0,1fr) 26px"><span class="lab">其他</span><div class="bar"><i style="width:0%"></i></div><span class="val">0</span></div>
+        </section>
+        <section class="panel side-card">
+          <h3>复习计划</h3>
+          <div class="rel"><span>今天</span><span class="n">3 道</span></div>
+          <div class="rel"><span>明天</span><span class="n">2 道</span></div>
+          <div class="rel"><span>12-08</span><span class="n">1 道</span></div>
+          <div class="rel"><span>12-11</span><span class="n">1 道</span></div>
+          <p class="hint" style="margin:10px 0 0">间隔重复：答对一次间隔 ×2.5，答错回到 1 天。</p>
+        </section>
+        <section class="panel side-card">
+          <h3>最近复习</h3>
+          <a class="recent-item" href="problem.html"><span>704 · 二分查找</span><span class="mono">答对</span></a>
+          <a class="recent-item" href="problem.html"><span>278 · 错误版本</span><span class="mono">答对</span></a>
+          <a class="recent-item" href="problem.html"><span>153 · 最小值</span><span class="mono">答错</span></a>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>

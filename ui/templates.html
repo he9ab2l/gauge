@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>代码模板 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="notes" data-crumb="代码模板" data-parent="知识库">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="page-head">
+      <div>
+        <h1>代码模板</h1>
+        <p>24 个模板 · 常用 8 个</p>
+      </div>
+      <button class="btn btn-outline">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        新建模板
+      </button>
+    </div>
+
+    <div class="toolbar" style="margin-bottom:10px">
+      <label class="field" style="flex:1;max-width:320px">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="搜索模板或关键字">
+      </label>
+      <div class="chips"><button class="chip" aria-pressed="true">全部</button><button class="chip">收藏 <span class="n">5</span></button></div>
+    </div>
+
+    <div class="tpl-grid">
+      <aside class="tpl-side" aria-label="模板分类">
+        <button class="tpl-item" aria-current="true">二分查找</button>
+        <button class="tpl-item">并查集</button>
+        <button class="tpl-item">线段树</button>
+        <button class="tpl-item">图与最短路</button>
+        <button class="tpl-item">字符串</button>
+        <button class="tpl-item">快速幂</button>
+        <button class="tpl-item">输入输出</button>
+        <button class="tpl-item">调试</button>
+      </aside>
+      <div class="tpl-main">
+        <div class="toolbar" style="padding:12px 16px;border-bottom:1px solid var(--line)">
+          <div>
+            <div style="font-size:14px;font-weight:600">二分 · 第一个不小于 target 的位置</div>
+            <div class="hint" style="margin-top:2px">C++17 · 更新于 3 天前 · 使用 42 次</div>
+          </div>
+          <span class="spacer"></span>
+          <button class="star" aria-pressed="true" aria-label="取消收藏"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.7 5.4 6 .9-4.3 4.2 1 5.9-5.4-2.8-5.4 2.8 1-5.9L3.3 9.3l6-.9z"/></svg></button>
+          <button class="btn btn-outline" style="height:28px;font-size:12.5px">编辑</button>
+          <button class="btn btn-primary" style="height:28px;font-size:12.5px">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 9h9v9H9z"/><path d="M6 15H4V4h11v2"/></svg>
+            复制代码
+          </button>
+        </div>
+        <div class="code" style="padding:14px 0;font-size:12.5px">
+          <div class="cl"><span class="bp"></span><span class="gutter">1</span><span><span class="cm">// 返回第一个 &gt;= t 的下标；不存在时返回 n</span></span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">2</span><span><span class="kw">int</span> <span class="fn">lower_bound_</span>(<span class="kw">const</span> vector&lt;<span class="kw">int</span>&gt;&amp; a, <span class="kw">int</span> t) {</span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">3</span><span>    <span class="kw">int</span> l = <span class="nu">0</span>, r = (<span class="kw">int</span>)a.<span class="fn">size</span>();</span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">4</span><span>    <span class="kw">while</span> (l &lt; r) {</span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">5</span><span>        <span class="kw">int</span> m = l + (r - l) / <span class="nu">2</span>;</span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">6</span><span>        <span class="kw">if</span> (a[m] &lt; t) l = m + <span class="nu">1</span>;</span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">7</span><span>        <span class="kw">else</span> r = m;</span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">8</span><span>    }</span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">9</span><span>    <span class="kw">return</span> l;</span></div>
+          <div class="cl"><span class="bp"></span><span class="gutter">10</span><span>}</span></div>
+        </div>
+        <div style="padding:14px 16px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <span class="hint">插入到：</span>
+          <select class="select" aria-label="工作空间"><option>二分与双指针</option><option>模板库</option></select>
+          <button class="btn btn-outline" style="height:28px;font-size:12.5px">插入工作空间</button>
+          <span class="spacer"></span>
+          <span class="hint">也用于：<a href="problem.html">704</a> · <a href="problem.html">34</a> · <a href="problem.html">875</a></span>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>

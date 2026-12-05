@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>34. 在排序数组中查找元素的第一个和最后一个位置 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="problems" data-crumb="34. 首尾位置" data-parent="算法题库">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content" style="padding-bottom:18px">
+    <div class="page-head" style="margin-bottom:14px">
+      <div style="min-width:0">
+        <div class="toolbar" style="gap:8px;margin-bottom:6px">
+          <span class="diff mid">中等</span>
+          <i class="tag">二分</i><i class="tag">数组</i><i class="tag">边界</i>
+          <span class="hint">·  通过率 45.1%  ·  我的第 3 次尝试</span>
+        </div>
+        <h1 style="font-size:20px">34. 在排序数组中查找元素的第一个和最后一个位置</h1>
+      </div>
+      <div class="toolbar" style="flex:none">
+        <button class="btn btn-ghost" title="上一题">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>上一题
+        </button>
+        <button class="btn btn-ghost" title="下一题">
+          下一题<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
+        <button class="btn btn-outline">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h11l3 3v13H5z"/><path d="M9 9h6M9 13h4"/></svg>
+          笔记
+        </button>
+      </div>
+    </div>
+
+    <div class="solve">
+      <!-- 题面 -->
+      <section class="statement" aria-label="题目描述">
+        <div class="tabs" style="padding:0 16px;flex:none">
+          <button class="tab" aria-selected="true">题目</button>
+          <button class="tab">题解 <span class="n">2</span></button>
+          <button class="tab">提交记录 <span class="n">3</span></button>
+        </div>
+        <div class="st-body">
+          <p>给你一个按照非递减顺序排列的整数数组 <code>nums</code>，和一个目标值 <code>target</code>。请你找出给定目标值在数组中的开始位置和结束位置。</p>
+          <p>如果数组中不存在目标值 <code>target</code>，返回 <code>[-1, -1]</code>。</p>
+          <p>你必须设计并实现时间复杂度为 <code>O(log n)</code> 的算法解决此问题。</p>
+
+          <h3>示例 1</h3>
+          <div class="sample">
+            <div class="hd"><span>输入</span><span>nums = [5,7,7,8,8,10], target = 8</span></div>
+            <pre>[3, 4]</pre>
+          </div>
+          <h3>示例 2</h3>
+          <div class="sample">
+            <div class="hd"><span>输入</span><span>nums = [5,7,7,8,8,10], target = 6</span></div>
+            <pre>[-1, -1]</pre>
+          </div>
+
+          <h3>数据范围</h3>
+          <p><code>0 ≤ nums.length ≤ 10⁵</code>，<code>-10⁹ ≤ nums[i], target ≤ 10⁹</code>，<code>nums</code> 非递减。</p>
+
+          <h3>我的笔记</h3>
+          <p>两次二分：<code>lower_bound(t)</code> 给左界，<code>lower_bound(t+1) - 1</code> 给右界。注意 <code>t+1</code> 溢出与空数组。</p>
+          <p style="margin-top:14px"><a class="hint" href="note.html">关联笔记：二分边界三问 →</a></p>
+        </div>
+      </section>
+
+      <!-- 编辑器 -->
+      <section class="solve-right" aria-label="代码与提交">
+        <div class="editor">
+          <div class="edtabs">
+            <button class="edtab" aria-selected="true"><span class="dirty"></span>solution.cpp</button>
+            <button class="edtab" aria-selected="false"><span class="mono">解法二 · 内置</span></button>
+            <span style="flex:1;border-right:1px solid var(--line)"></span>
+            <span class="toolbar" style="padding:0 8px;gap:4px">
+              <button class="iconbtn" aria-label="格式化"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h10M4 12h16M4 18h7"/></svg></button>
+              <button class="iconbtn" aria-label="版本快照"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v5l3 2"/></svg></button>
+            </span>
+          </div>
+          <div class="code" style="font-size:12.5px">
+            <div class="cl"><span class="bp"></span><span class="gutter">1</span><span><span class="kw">class</span> <span class="ty">Solution</span> {</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">2</span><span><span class="kw">public</span>:</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">3</span><span>    <span class="kw">int</span> <span class="fn">lower</span>(<span class="kw">const</span> vector&lt;<span class="kw">int</span>&gt;&amp; a, <span class="kw">int</span> t) {</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">4</span><span>        <span class="kw">int</span> l = <span class="nu">0</span>, r = (<span class="kw">int</span>)a.<span class="fn">size</span>();</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">5</span><span>        <span class="kw">while</span> (l &lt; r) {</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">6</span><span>            <span class="kw">int</span> m = l + (r - l) / <span class="nu">2</span>;</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">7</span><span>            <span class="kw">if</span> (a[m] &lt; t) l = m + <span class="nu">1</span>;</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">8</span><span>            <span class="kw">else</span> r = m;</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">9</span><span>        }</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">10</span><span>        <span class="kw">return</span> l;</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">11</span><span>    }</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">12</span><span></span></div>
+            <div class="cl is-cur has-bp"><span class="bp"></span><span class="gutter">13</span><span>    vector&lt;<span class="kw">int</span>&gt; <span class="fn">searchRange</span>(vector&lt;<span class="kw">int</span>&gt;&amp; a, <span class="kw">int</span> t) {</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">14</span><span>        <span class="kw">int</span> lo = <span class="fn">lower</span>(a, t);</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">15</span><span>        <span class="kw">if</span> (lo == (<span class="kw">int</span>)a.<span class="fn">size</span>() || a[lo] != t)</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">16</span><span>            <span class="kw">return</span> {<span class="nu">-1</span>, <span class="nu">-1</span>};</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">17</span><span>        <span class="kw">return</span> {lo, <span class="fn">lower</span>(a, t + <span class="nu">1</span>) - <span class="nu">1</span>};</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">18</span><span>    }</span></div>
+            <div class="cl"><span class="bp"></span><span class="gutter">19</span><span>};</span></div>
+          </div>
+        </div>
+
+        <div class="solvecase">
+          <div class="dockhead">
+            <button aria-selected="true">测试用例 <span class="n">3</span></button>
+            <button>程序输出</button>
+            <button>提交评测</button>
+            <span class="spacer"></span>
+            <button class="btn btn-outline" style="height:24px;font-size:12px;padding:0 9px">运行</button>
+            <button class="btn btn-primary" style="height:24px;font-size:12px;padding:0 9px">提交</button>
+          </div>
+          <div class="dockbody">
+            <div class="dockcase">
+              <div class="case sel"><span style="color:var(--ok)">✓</span><span class="in">[5,7,7,8,8,10] 8 → [3,4]</span><span class="t">0.2 ms</span></div>
+              <div class="case"><span style="color:var(--ok)">✓</span><span class="in">[5,7,7,8,8,10] 6 → [-1,-1]</span><span class="t">0.2 ms</span></div>
+              <div class="case"><span style="color:var(--err)">✕</span><span class="in">[] 0 → 期望 [-1,-1]，实际崩溃</span><span class="t">0.1 ms</span></div>
+            </div>
+            <div class="outpane">
+              <div class="dim">case 03 · stderr</div>
+              <div class="bad">runtime error: index 0 out of bounds for array of size 0</div>
+              <div class="dim" style="margin-top:6px">提示：先判断数组为空再取 a[lo]。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="assets/shell.js"></script>
+</body>
+</html>

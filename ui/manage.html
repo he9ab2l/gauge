@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题库管理 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="problems" data-crumb="题库管理" data-parent="算法题库">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="page-head">
+      <div>
+        <h1>题库管理</h1>
+        <p>248 题 · 246 已发布 · 2 草稿 · 1 校验失败</p>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-outline">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12M8 7l4-4 4 4M5 15v4h14v-4"/></svg>
+          导入
+        </button>
+        <button class="btn btn-outline">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21V9M8 17l4 4 4-4M5 3v4h14V3"/></svg>
+          导出
+        </button>
+        <button class="btn btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          新建题目
+        </button>
+      </div>
+    </div>
+
+    <div class="toolbar" style="margin-bottom:10px">
+      <label class="field" style="flex:1;max-width:340px">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="搜索题号、标题或标签">
+      </label>
+      <div class="chips">
+        <button class="chip" aria-pressed="true">全部 <span class="n">248</span></button>
+        <button class="chip">已发布 <span class="n">246</span></button>
+        <button class="chip">草稿 <span class="n">2</span></button>
+        <button class="chip">校验失败 <span class="n">1</span></button>
+      </div>
+    </div>
+
+    <section class="panel" style="padding:0;overflow:hidden">
+      <div class="qrow head" style="grid-template-columns:52px minmax(0,1fr) 62px 130px 74px 90px 88px 28px">
+        <span>题号</span><span>标题</span><span>难度</span><span>标签</span><span>测试点</span><span>校验</span><span>更新时间</span><span></span>
+      </div>
+      <div class="qrow" style="grid-template-columns:52px minmax(0,1fr) 62px 130px 74px 90px 88px 28px">
+        <span class="qid">34</span>
+        <span class="qtitle"><a href="problem.html">在排序数组中查找元素的第一个和最后一个位置</a><span class="tag" style="color:var(--text-3)">已发布</span></span>
+        <span class="diff mid">中等</span>
+        <span class="qtags"><i class="tag">二分</i><i class="tag">边界</i></span>
+        <span class="pass">12</span>
+        <span><i class="tag" style="color:var(--ok);border-color:color-mix(in srgb,var(--ok) 30%,var(--line))">通过</i></span>
+        <span class="pass">12-05</span>
+        <button class="iconbtn" aria-label="更多"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></button>
+      </div>
+      <div class="qrow" style="grid-template-columns:52px minmax(0,1fr) 62px 130px 74px 90px 88px 28px">
+        <span class="qid">153</span>
+        <span class="qtitle"><a href="problem.html">寻找旋转排序数组中的最小值</a><span class="tag" style="color:var(--text-3)">已发布</span></span>
+        <span class="diff mid">中等</span>
+        <span class="qtags"><i class="tag">二分</i></span>
+        <span class="pass">10</span>
+        <span><i class="tag" style="color:var(--ok);border-color:color-mix(in srgb,var(--ok) 30%,var(--line))">通过</i></span>
+        <span class="pass">12-04</span>
+        <button class="iconbtn" aria-label="更多"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></button>
+      </div>
+      <div class="qrow" style="grid-template-columns:52px minmax(0,1fr) 62px 130px 74px 90px 88px 28px">
+        <span class="qid">875</span>
+        <span class="qtitle"><a href="problem.html">爱吃香蕉的珂珂</a><span class="tag" style="color:var(--text-3)">已发布</span></span>
+        <span class="diff mid">中等</span>
+        <span class="qtags"><i class="tag">二分答案</i></span>
+        <span class="pass">14</span>
+        <span><i class="tag" style="color:var(--warn);border-color:color-mix(in srgb,var(--warn) 30%,var(--line))">3 警告</i></span>
+        <span class="pass">12-03</span>
+        <button class="iconbtn" aria-label="更多"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></button>
+      </div>
+      <div class="qrow" style="grid-template-columns:52px minmax(0,1fr) 62px 130px 74px 90px 88px 28px">
+        <span class="qid">4</span>
+        <span class="qtitle"><a href="problem.html">寻找两个正序数组的中位数</a><span class="tag" style="color:var(--text-3)">已发布</span></span>
+        <span class="diff hard">困难</span>
+        <span class="qtags"><i class="tag">二分</i><i class="tag">分治</i></span>
+        <span class="pass">18</span>
+        <span><i class="tag" style="color:var(--err);border-color:color-mix(in srgb,var(--err) 30%,var(--line))">1 失败</i></span>
+        <span class="pass">12-02</span>
+        <button class="iconbtn" aria-label="更多"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></button>
+      </div>
+      <div class="qrow" style="grid-template-columns:52px minmax(0,1fr) 62px 130px 74px 90px 88px 28px">
+        <span class="qid">1004</span>
+        <span class="qtitle"><a href="problem.html">最大连续 1 的个数 III（草稿）</a><span class="tag" style="color:var(--text-3)">草稿</span></span>
+        <span class="diff mid">中等</span>
+        <span class="qtags"><i class="tag">滑动窗口</i></span>
+        <span class="pass">—</span>
+        <span><i class="tag">未校验</i></span>
+        <span class="pass">今天</span>
+        <button class="iconbtn" aria-label="更多"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></button>
+      </div>
+      <div class="pager"><span>第 1–5 条，共 248 条</span><nav><a href="#" aria-current="page">1</a><a href="#">2</a><a href="#">3</a><a href="#">…</a><a href="#">50</a></nav></div>
+    </section>
+
+    <div class="two-col" style="margin-top:14px;grid-template-columns:minmax(0,1fr) 340px">
+      <section class="panel" style="padding:14px 16px">
+        <h2 style="margin:0 0 10px;font-size:13px">校验规则</h2>
+        <ul class="hint" style="margin:0;padding-left:18px;line-height:1.9">
+          <li>题面必须包含输入输出说明与至少 2 组样例</li>
+          <li>每个测试点需有输入、期望输出与时间上限</li>
+          <li>标程需在 2 倍时限内通过全部测试点</li>
+          <li>样例中的空格与换行会逐字符比对</li>
+        </ul>
+      </section>
+      <section class="panel" style="padding:14px 16px">
+        <h2 style="margin:0 0 10px;font-size:13px">失败详情 · 4. 中位数</h2>
+        <p class="hint" style="margin:0 0 8px;line-height:1.7">测试点 17 期望 <code>2.50000</code>，标程输出 <code>2.5000</code>；浮点比较需允许 1e-5 误差。</p>
+        <button class="btn btn-outline" style="height:28px;font-size:12.5px">重新校验</button>
+      </section>
+    </div>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>

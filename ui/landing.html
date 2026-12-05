@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gauge — 把刷题做成一件可以度量的事</title>
+<meta name="description" content="Gauge 是本地优先的算法练习工作站：题目、代码、笔记与复习在同一个工作台里，每次提交都留下记录。">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/landing.css">
+</head>
+<body class="landing">
+
+<header class="lnav">
+  <div class="wrap lrow">
+    <a class="lbrand" href="landing.html"><span class="mark">G</span>Gauge</a>
+    <nav>
+      <a href="#work">功能</a>
+      <a href="#flow">工作流</a>
+      <a href="#metrics">度量</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="cta">
+      <a class="ghost" href="index.html">页面索引</a>
+      <a class="btn btn-primary" href="overview.html">打开工作台</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <span class="eyebrow">本地优先 · 无需登录</span>
+    <h1>刷题这件事，<br>值得被<em>度量</em>。</h1>
+    <p class="lede">题目、代码、笔记和复习，放进同一个工作台。每次提交留下记录，每道错题自动排进下一次复习。你不需要排行榜，只需要知道自己比上周走得远一点。</p>
+    <div class="actions">
+      <a class="btn btn-primary btn-lg" href="overview.html">打开工作台</a>
+      <a class="link-arrow" href="#flow">先看看它怎么用
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="fact">
+      <span>数据只存本机</span>
+      <span>C++ · Python · Rust</span>
+      <span>键盘驱动</span>
+      <span>17 个页面原型</span>
+    </div>
+
+    <figure class="shot">
+      <img src="../shots/workspace-editor-1440.png" alt="工作空间：左侧资源管理器，中间代码编辑器，右侧调试面板，底部测试用例">
+      <figcaption><span>工作空间 · 四块面板落在同一个网格里</span><span>1440 × 900</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="band" id="work">
+    <div class="sec-head">
+      <h2>一个工作台，<br>装下练习的全部环节。</h2>
+      <p>大多数刷题工具只负责「做题」这一刻。Gauge 在意的是这一刻之后：这道题为什么错、和哪条笔记有关、什么时候该再看一遍。</p>
+    </div>
+    <div class="feats">
+      <article class="feat">
+        <span class="no">01</span>
+        <h3>编辑器与调试同屏</h3>
+        <p>资源管理器、代码、变量与调用栈、测试用例四区固定，切换不再靠弹窗和跳页，视线始终停在代码上。</p>
+      </article>
+      <article class="feat">
+        <span class="no">02</span>
+        <h3>每道题都有上下文</h3>
+        <p>题面、笔记、提交记录、关联文件挂在同一个条目下。三个月后回来，你仍然知道当时卡在哪里。</p>
+      </article>
+      <article class="feat">
+        <span class="no">03</span>
+        <h3>复习由错题驱动</h3>
+        <p>答错自动进入队列，间隔按 1 → 3 → 7 → 15 天递增。通过两次之后，这道题才真正离开你的清单。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="flow">
+    <div class="sec-head">
+      <h2>从打开到记下，<br>六步，没有多余动作。</h2>
+      <p>流程按一次真实练习的顺序排列。每一步都只有一个主要操作，快捷键覆盖高频路径。</p>
+    </div>
+    <div class="flow">
+      <div class="steps">
+        <div class="step"><span class="n">01</span><div><h4>打开项目</h4><p>工作空间按主题分组，收藏的项目排在最前，最近修改时间直接可见。</p></div></div>
+        <div class="step"><span class="n">02</span><div><h4>读题与笔记并排</h4><p>题面在左，笔记与关联知识点在右。此前写过的思路会一起出现。</p></div></div>
+        <div class="step"><span class="n">03</span><div><h4>写代码</h4><p>单文件即可运行，也可以多文件组织；模板一键插入，缩进与语言跟项目走。</p></div></div>
+        <div class="step"><span class="n">04</span><div><h4>运行与追踪</h4><p>测试用例逐条比对，失败的那条直接展开输入、期望与你的输出。</p></div></div>
+        <div class="step"><span class="n">05</span><div><h4>提交</h4><p>耗时与内存记进提交历史，同一道题的每一次尝试都保留，可以回看。</p></div></div>
+        <div class="step"><span class="n">06</span><div><h4>记一笔</h4><p>用 ⌘J 快速记录：一段结论、一条待办，或一个还需要验证的猜想。</p></div></div>
+      </div>
+      <figure class="shot">
+        <img src="../shots/problem-1440.png" alt="题目与解题页面：左侧题面与笔记，右侧代码与测试用例">
+        <figcaption><span>题目与解题 · 题面和代码同屏</span><span>1440 × 900</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="metrics">
+    <div class="sec-head">
+      <h2>只看三个数，<br>就知道自己在哪儿。</h2>
+      <p>时长说明投入，通过率说明方法，薄弱分类说明下一步往哪走。其余数字都是噪声。</p>
+    </div>
+    <div class="metric-band">
+      <div>
+        <div class="big">18.5 h</div>
+        <div class="cap">最近 30 天学习时长</div>
+        <div class="note">较上期 +2.1 h</div>
+      </div>
+      <div>
+        <div class="big">68%</div>
+        <div class="cap">一次提交的通过率</div>
+        <div class="note">平均每题 2.5 次尝试</div>
+      </div>
+      <div>
+        <div class="big">71%</div>
+        <div class="cap">知识点覆盖率</div>
+        <div class="note">62 个知识点，掌握 44</div>
+      </div>
+    </div>
+    <figure class="shot" style="margin-top:32px">
+      <img src="../shots/stats-1440.png" alt="学习统计：学习时长趋势、难度分布、每日提交">
+      <figcaption><span>学习统计 · 趋势、分布与目标进度在同一屏</span><span>1440 × 1050</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="band">
+    <div class="sec-head">
+      <h2>克制的界面，<br>是为了让注意力留在题上。</h2>
+      <p>没有渐变、没有毛玻璃、没有第二个强调色。信息密度可以高，视觉噪声不行。</p>
+    </div>
+    <div class="principles">
+      <article class="principle"><h4>一个强调色</h4><p>只在需要你点、需要你注意的地方出现。其余用层级、间距和细线表达。</p></article>
+      <article class="principle"><h4>中文优先排版</h4><p>标点挤压、中英混排断行、等宽数字对齐，按中文阅读习惯处理，不照搬英文版式。</p></article>
+      <article class="principle"><h4>键盘可达</h4><p>⌘K 搜索、⌘Enter 运行、⌘J 快记。鼠标能做的一切，键盘也做得到。</p></article>
+      <article class="principle"><h4>断网可用</h4><p>数据存在浏览器本地，备份是一个 JSON 文件。没有账号，也没有云端同步的等待。</p></article>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="sec-head">
+      <h2>常见问题</h2>
+      <p>关于数据、语言和当前状态，先回答最常被问到的四个。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>现在可以用它刷题吗？</summary>
+        <p>目前的版本是可交互的视觉原型：页面、版式与组件都已完成，数据是示例内容，运行与提交是演示。它用来确认产品长什么样、信息怎么排，不包含判题后端。</p>
+      </details>
+      <details>
+        <summary>数据存在哪里？会丢吗？</summary>
+        <p>存在浏览器 localStorage，键名为 <code>fancode-state-v2</code>。清空浏览器数据会一起清掉，所以设置页提供导出 JSON 与从文件恢复。</p>
+      </details>
+      <details>
+        <summary>支持哪些语言？</summary>
+        <p>界面按 C++17 设计，演示中同时给出 C++20、Python 3.12、Rust 1.80 的选项。语言切换只影响代码区与编译配置，不影响版式。</p>
+      </details>
+      <details>
+        <summary>为什么不做排行榜和打卡分享？</summary>
+        <p>比较对象只有一个：上周的自己。社交与排行会把注意力从题目移到数字上，这不是这个工具想解决的问题。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="finale">
+    <h2>下一次练习，<br>从一个干净的工作台开始。</h2>
+    <div class="actions">
+      <a class="btn btn-primary btn-lg" href="overview.html">打开工作台</a>
+      <a class="link-arrow" href="index.html">浏览全部页面
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="lfoot">
+  <div class="wrap lrow">
+    <a class="lbrand" href="landing.html"><span class="mark">G</span>Gauge</a>
+    <span>视觉原型 · 0.1.0</span>
+    <nav>
+      <a href="index.html">页面索引</a>
+      <a href="../docs/UI视觉设计规范.md">设计规范</a>
+      <a href="../docs/页面设计清单.md">功能清单</a>
+    </nav>
+    <span class="sep">数据存于本机 · 无后端</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (location.hash === "#static") return;
+    var els = document.querySelectorAll(".band, .finale");
+    els.forEach(function (el) { el.classList.add("reveal"); });
+    if (!("IntersectionObserver" in window)) {
+      els.forEach(function (el) { el.classList.add("in"); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -12% 0px" });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>

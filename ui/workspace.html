@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工作空间 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="workspace" data-crumb="工作空间">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="page-head">
+      <div>
+        <h1>工作空间</h1>
+        <p>5 个项目，最近修改 2 小时前</p>
+      </div>
+      <button class="btn btn-primary">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        新建工作空间
+      </button>
+    </div>
+
+    <div class="toolbar" style="margin-bottom:14px">
+      <label class="field wide">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="搜索项目、文件名或代码">
+      </label>
+      <div class="chips">
+        <button class="chip" aria-pressed="true">全部</button>
+        <button class="chip">收藏 <span class="n">2</span></button>
+        <button class="chip">最近打开</button>
+      </div>
+      <span class="spacer"></span>
+      <select class="select" aria-label="排序">
+        <option>最近修改</option>
+        <option>创建时间</option>
+        <option>名称</option>
+      </select>
+    </div>
+
+    <section style="margin-bottom:18px">
+      <div class="toolbar" style="margin-bottom:8px">
+        <h2 style="margin:0;font-size:12px;font-weight:500;color:var(--text-3);letter-spacing:.06em">收藏</h2>
+      </div>
+      <div class="projcards">
+        <a class="pcard" href="workspace-editor.html">
+          <h3><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>二分与双指针</h3>
+          <p>边界条件、单调性证明与 20 道模板题</p>
+          <div class="foot"><span class="mono">C++17</span><span>2 小时前</span></div>
+        </a>
+        <a class="pcard" href="workspace-editor.html">
+          <h3><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>图论基础</h3>
+          <p>并查集、拓扑排序与最短路对比实验</p>
+          <div class="foot"><span class="mono">C++17</span><span>昨天</span></div>
+        </a>
+        <a class="pcard" href="workspace-editor.html">
+          <h3><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>模板库</h3>
+          <p>可复用的输入输出、快读与调试宏</p>
+          <div class="foot"><span class="mono">C++17</span><span>3 天前</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="panel" style="padding:0;overflow:hidden">
+      <div class="toolbar" style="padding:12px 16px">
+        <h2 style="margin:0;font-size:12px;font-weight:500;color:var(--text-3);letter-spacing:.06em">最近打开</h2>
+        <span class="spacer"></span>
+        <span class="hint">按最近修改排序</span>
+      </div>
+      <div class="proj" style="border-top:1px solid var(--line);background:var(--surface-2);font-size:11.5px;color:var(--text-3);height:32px;padding-top:0;padding-bottom:0">
+        <span>项目</span><span>语言</span><span class="hide-s">文件</span><span class="hide-s">最近修改</span><span></span>
+      </div>
+      <a class="proj" href="workspace-editor.html">
+        <span class="proj-name">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span>二分与双指针<div class="proj-sub">binary-search · 12 个文件</div></span>
+        </span>
+        <span class="mono" style="color:var(--text-2)">C++17</span>
+        <span class="hide-s mono" style="color:var(--text-3)">12</span>
+        <span class="hide-s" style="color:var(--text-3)">2 小时前</span>
+        <button class="star" aria-pressed="true" aria-label="取消收藏">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="m12 3 2.7 5.4 6 .9-4.3 4.2 1 5.9-5.4-2.8-5.4 2.8 1-5.9L3.3 9.3l6-.9z"/></svg>
+        </button>
+      </a>
+      <a class="proj" href="workspace-editor.html">
+        <span class="proj-name">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span>图论基础<div class="proj-sub">graph · 8 个文件</div></span>
+        </span>
+        <span class="mono" style="color:var(--text-2)">C++17</span>
+        <span class="hide-s mono" style="color:var(--text-3)">8</span>
+        <span class="hide-s" style="color:var(--text-3)">昨天 21:40</span>
+        <button class="star" aria-pressed="true" aria-label="取消收藏">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="m12 3 2.7 5.4 6 .9-4.3 4.2 1 5.9-5.4-2.8-5.4 2.8 1-5.9L3.3 9.3l6-.9z"/></svg>
+        </button>
+      </a>
+      <a class="proj" href="workspace-editor.html">
+        <span class="proj-name">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span>模板库<div class="proj-sub">templates · 5 个文件</div></span>
+        </span>
+        <span class="mono" style="color:var(--text-2)">C++17</span>
+        <span class="hide-s mono" style="color:var(--text-3)">5</span>
+        <span class="hide-s" style="color:var(--text-3)">3 天前</span>
+        <button class="star" aria-pressed="false" aria-label="收藏">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 3 2.7 5.4 6 .9-4.3 4.2 1 5.9-5.4-2.8-5.4 2.8 1-5.9L3.3 9.3l6-.9z"/></svg>
+        </button>
+      </a>
+      <a class="proj" href="workspace-editor.html">
+        <span class="proj-name">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span>字符串处理<div class="proj-sub">string · 6 个文件</div></span>
+        </span>
+        <span class="mono" style="color:var(--text-2)">C++17</span>
+        <span class="hide-s mono" style="color:var(--text-3)">6</span>
+        <span class="hide-s" style="color:var(--text-3)">上周</span>
+        <button class="star" aria-pressed="false" aria-label="收藏">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 3 2.7 5.4 6 .9-4.3 4.2 1 5.9-5.4-2.8-5.4 2.8 1-5.9L3.3 9.3l6-.9z"/></svg>
+        </button>
+      </a>
+      <a class="proj" href="workspace-editor.html">
+        <span class="proj-name">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span>杂项草稿<div class="proj-sub">scratch · 3 个文件</div></span>
+        </span>
+        <span class="mono" style="color:var(--text-2)">C++17</span>
+        <span class="hide-s mono" style="color:var(--text-3)">3</span>
+        <span class="hide-s" style="color:var(--text-3)">2026-11-28</span>
+        <button class="star" aria-pressed="false" aria-label="收藏">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 3 2.7 5.4 6 .9-4.3 4.2 1 5.9-5.4-2.8-5.4 2.8 1-5.9L3.3 9.3l6-.9z"/></svg>
+        </button>
+      </a>
+    </section>
+    <p class="hint" style="margin:10px 0 0">原型状态：列表与排序为静态展示，新建、重命名、删除在正式版中走弹窗。</p>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>

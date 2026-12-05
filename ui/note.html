@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二分边界的三个问题 · 知识库 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="notes" data-crumb="二分边界的三个问题" data-parent="知识库">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="doc-meta">
+      <span class="tag">算法</span><i class="tag">二分</i><i class="tag">边界</i>
+      <span class="save-badge">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg>
+        已自动保存 · 2 天前
+      </span>
+      <span class="spacer" style="flex:1"></span>
+      <button class="star" aria-pressed="true" aria-label="取消收藏"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.7 5.4 6 .9-4.3 4.2 1 5.9-5.4-2.8-5.4 2.8 1-5.9L3.3 9.3l6-.9z"/></svg></button>
+      <button class="btn btn-outline" style="height:28px;font-size:12.5px">编辑</button>
+    </div>
+    <h1 class="doc-title">二分边界的三个问题</h1>
+
+    <div class="two-col" style="margin-top:22px;grid-template-columns:minmax(0,1fr) 240px">
+      <article class="doc">
+        <p>二分的实现细节很多：区间开闭、循环条件、取中方式、答案归属。与其记四套模板，不如先回答三个问题——它们决定了剩下所有写法。</p>
+
+        <h2 id="q1">一、区间用闭区间还是半开区间</h2>
+        <p>闭区间 <code>[l, r]</code> 的好处是「区间内每个位置都可能成为答案」，坏处是空区间要写成 <code>l &gt; r</code>；半开区间 <code>[l, r)</code> 的好处是长度直接是 <code>r - l</code>，坏处是取元素需要保证 <code>l &lt; r</code>。</p>
+        <blockquote>选择标准：答案位置是否可能落在 <code>r</code> 之后。求「第一个满足条件的位置」时，半开区间更自然，因为 <code>r = n</code> 天然表示「没有答案」。</blockquote>
+
+        <h2 id="q2">二、循环条件写 &lt; 还是 ≤</h2>
+        <p>它其实是第一个问题的推论，不是独立选择：</p>
+        <ul>
+          <li>闭区间 <code>[l, r]</code> 用 <code>while (l &lt;= r)</code>，因为 <code>l == r</code> 时区间仍有一个元素；</li>
+          <li>半开区间 <code>[l, r)</code> 用 <code>while (l &lt; r)</code>，因为 <code>l == r</code> 时区间已经为空。</li>
+        </ul>
+        <div class="codewrap">
+          <div class="hd"><span>solution.cpp</span><span>C++17</span></div>
+          <pre><span class="kw">int</span> lower(<span class="kw">const</span> vector&lt;<span class="kw">int</span>&gt;&amp; a, <span class="kw">int</span> t) {
+    <span class="kw">int</span> l = <span class="nu">0</span>, r = (<span class="kw">int</span>)a.size();
+    <span class="kw">while</span> (l &lt; r) {
+        <span class="kw">int</span> m = l + (r - l) / <span class="nu">2</span>;
+        <span class="kw">if</span> (a[m] &lt; t) l = m + <span class="nu">1</span>;
+        <span class="kw">else</span> r = m;
+    }
+    <span class="kw">return</span> l;   <span class="cm">// 可能等于 n</span>
+}</pre>
+        </div>
+
+        <h2 id="q3">三、答案落在 l 还是 r</h2>
+        <p>看谁在循环结束时「收敛到答案」。上面的写法里，<code>r</code> 始终是候选答案的右界，<code>l</code> 单调向答案靠近，结束时 <code>l == r</code>，所以返回 <code>l</code>。</p>
+        <p>如果写成 <code>l = m</code> / <code>r = m - 1</code>（闭区间版本），结束时 <code>l &gt; r</code>，答案在 <code>l</code>；这时取中必须用 <code>(l + r + 1) / 2</code> 上取整，否则 <code>l = m</code> 可能原地不动。</p>
+
+        <h2 id="check">自检清单</h2>
+        <ul>
+          <li>能不能手写空数组、全相同、target 不存在三种情况？</li>
+          <li>取中会不会溢出（<code>l + r</code> 超出 int）？</li>
+          <li>循环里是否一定缩小了区间？</li>
+        </ul>
+        <p>关联练习：<a href="problem.html">34. 首尾位置</a>、875. 爱吃香蕉的珂珂。</p>
+      </article>
+
+      <aside style="display:flex;flex-direction:column;gap:14px;position:sticky;top:76px">
+        <section class="panel side-card">
+          <h3>目录</h3>
+          <div class="toc">
+            <a href="#q1" class="on">一、区间开闭</a>
+            <a href="#q2">二、循环条件</a>
+            <a href="#q3">三、答案归属</a>
+            <a href="#check">自检清单</a>
+          </div>
+        </section>
+        <section class="panel side-card">
+          <h3>关联</h3>
+          <a class="rel" href="problem.html"><span>34. 首尾位置</span><span class="mono">题目</span></a>
+          <a class="rel" href="problem.html"><span>704. 二分查找</span><span class="mono">题目</span></a>
+          <a class="rel" href="workspace-editor.html"><span>binary_search.cpp</span><span class="mono">文件</span></a>
+          <a class="rel" href="note.html"><span>lower_bound 的不变式</span><span class="mono">笔记</span></a>
+        </section>
+        <section class="panel side-card">
+          <h3>知识点</h3>
+          <div class="rel"><span>二分查找</span><span class="n">掌握</span></div>
+          <div class="rel"><span>循环不变式</span><span class="n">复习中</span></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>

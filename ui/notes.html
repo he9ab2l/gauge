@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识库 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="notes" data-crumb="知识库">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="page-head">
+      <div>
+        <h1>知识库</h1>
+        <p>86 篇笔记 · 本周更新 4 篇</p>
+      </div>
+      <a class="btn btn-primary" href="note.html">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        新建笔记
+      </a>
+    </div>
+
+    <div class="two-col" style="grid-template-columns:220px minmax(0,1fr)">
+      <aside class="panel" style="padding:0;overflow:hidden">
+        <div style="padding:12px 14px 6px;font-size:11px;letter-spacing:.06em;color:var(--text-3)">分类</div>
+        <div class="catnav">
+          <a class="catitem" href="#" aria-current="true">全部笔记<span class="n">86</span></a>
+          <a class="catitem" href="#">算法<span class="n">34</span></a>
+          <a class="catitem" href="#">数据结构<span class="n">21</span></a>
+          <a class="catitem" href="#">C / C++<span class="n">18</span></a>
+          <a class="catitem" href="#">数学基础<span class="n">9</span></a>
+          <a class="catitem" href="#">工程实践<span class="n">4</span></a>
+        </div>
+        <div style="padding:12px 14px 6px;border-top:1px solid var(--line);margin-top:6px;font-size:11px;letter-spacing:.06em;color:var(--text-3)">标签</div>
+        <div class="chips" style="padding:0 12px 14px">
+          <button class="chip" aria-pressed="true">二分</button>
+          <button class="chip">边界</button>
+          <button class="chip">并查集</button>
+          <button class="chip">复杂度</button>
+        </div>
+      </aside>
+
+      <div>
+        <div class="toolbar" style="margin-bottom:10px">
+          <label class="field" style="flex:1;max-width:420px">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="搜索标题、正文或代码">
+          </label>
+          <div class="chips">
+            <button class="chip" aria-pressed="true">最近编辑</button>
+            <button class="chip">收藏 <span class="n">7</span></button>
+          </div>
+        </div>
+
+        <section class="panel" style="padding:0;overflow:hidden">
+          <a class="nrow" href="note.html">
+            <h3>二分边界的三个问题 <span class="tag" style="color:var(--text-3)">算法</span></h3>
+            <p>闭区间与半开区间怎么选、循环条件写 &lt; 还是 ≤、答案落在 l 还是 r——这三个问题决定了二分会不会死循环。</p>
+            <div class="meta"><i class="tag">二分</i><i class="tag">边界</i><span class="when">2 天前</span></div>
+          </a>
+          <a class="nrow" href="note.html">
+            <h3>并查集的路径压缩与按秩合并</h3>
+            <p>两种优化各自解决什么问题，为什么同时使用时均摊复杂度是反阿克曼函数。</p>
+            <div class="meta"><i class="tag">并查集</i><i class="tag">图论</i><span class="when">3 天前</span></div>
+          </a>
+          <a class="nrow" href="note.html">
+            <h3>为什么 lower_bound 返回的是第一个不小于的值</h3>
+            <p>从不变式出发推导，而不是背结论：维护「答案一定在 [l, r] 内」，每一步都在缩小这个区间。</p>
+            <div class="meta"><i class="tag">二分</i><i class="tag">复杂度</i><span class="when">3 天前</span></div>
+          </a>
+          <a class="nrow" href="note.html">
+            <h3>STL 容器选择速查</h3>
+            <p>vector、deque、list、map、unordered_map 的内存布局与常见操作复杂度对照。</p>
+            <div class="meta"><i class="tag">C++</i><i class="tag">容器</i><span class="when">上周</span></div>
+          </a>
+          <a class="nrow" href="note.html">
+            <h3>快速幂与矩阵快速幂</h3>
+            <p>把线性递推写成矩阵乘法，用 O(k³ log n) 求第 n 项；附 2×2 模板与取模细节。</p>
+            <div class="meta"><i class="tag">数学</i><i class="tag">递推</i><span class="when">上周</span></div>
+          </a>
+          <a class="nrow" href="note.html">
+            <h3>调试宏与对拍脚本</h3>
+            <p>本地开启 assert 与打印宏，和暴力解对拍 1000 组随机数据的写法。</p>
+            <div class="meta"><i class="tag">工程</i><i class="tag">调试</i><span class="when">2026-11-24</span></div>
+          </a>
+        </section>
+        <p class="hint" style="margin:10px 0 0">按最近编辑排序 · 共 86 篇</p>
+      </div>
+    </div>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>

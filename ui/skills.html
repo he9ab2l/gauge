@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>能力分析 · 学习统计 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="stats" data-crumb="能力分析" data-parent="学习统计">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="page-head">
+      <div>
+        <h1>能力分析</h1>
+        <p>基于 156 道已通过题目的标签统计</p>
+      </div>
+      <div class="seg" aria-label="范围"><button aria-pressed="true">近 90 天</button><button aria-pressed="false">全部</button></div>
+    </div>
+
+    <section class="panel strip" style="margin-bottom:14px;padding:0">
+      <div><div class="hint">知识覆盖率</div><div class="metric">71%</div><div class="sub">62 个知识点 · 掌握 44</div></div>
+      <div><div class="hint">最强分类</div><div class="metric" style="font-size:19px">二分查找</div><div class="sub ok">82% 掌握</div></div>
+      <div><div class="hint">薄弱分类</div><div class="metric" style="font-size:19px">动态规划</div><div class="sub warn">47% 掌握</div></div>
+      <div><div class="hint">错题集中</div><div class="metric" style="font-size:19px">边界条件</div><div class="sub">5 道未复习</div></div>
+    </section>
+
+    <div class="two-col" style="grid-template-columns:minmax(0,1fr) 340px">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <section class="panel" style="padding:16px 18px">
+          <div class="toolbar" style="margin-bottom:14px"><h2 style="margin:0;font-size:14px">算法分类</h2><span class="spacer"></span><span class="hint">掌握度 = 已通过 ÷ 关联题</span></div>
+          <div class="hbars">
+            <div class="hbar"><span class="lab">二分查找</span><div class="bar"><i style="width:82%"></i></div><span class="val">82%</span></div>
+            <div class="hbar"><span class="lab">双指针</span><div class="bar"><i style="width:74%"></i></div><span class="val">74%</span></div>
+            <div class="hbar"><span class="lab">贪心</span><div class="bar"><i style="width:61%"></i></div><span class="val">61%</span></div>
+            <div class="hbar"><span class="lab">图论</span><div class="bar"><i style="width:54%"></i></div><span class="val">54%</span></div>
+            <div class="hbar"><span class="lab">动态规划</span><div class="bar"><i style="width:47%"></i></div><span class="val">47%</span></div>
+            <div class="hbar"><span class="lab">字符串</span><div class="bar"><i style="width:32%"></i></div><span class="val">32%</span></div>
+          </div>
+        </section>
+
+        <section class="panel" style="padding:16px 18px">
+          <div class="toolbar" style="margin-bottom:14px"><h2 style="margin:0;font-size:14px">数据结构</h2><span class="spacer"></span><span class="hint">近 90 天</span></div>
+          <div class="hbars">
+            <div class="hbar"><span class="lab">数组 / 字符串</span><div class="bar"><i style="width:88%"></i></div><span class="val">88%</span></div>
+            <div class="hbar"><span class="lab">哈希表</span><div class="bar"><i style="width:76%"></i></div><span class="val">76%</span></div>
+            <div class="hbar"><span class="lab">栈 / 队列</span><div class="bar"><i style="width:69%"></i></div><span class="val">69%</span></div>
+            <div class="hbar"><span class="lab">二叉树</span><div class="bar"><i style="width:58%"></i></div><span class="val">58%</span></div>
+            <div class="hbar"><span class="lab">并查集</span><div class="bar"><i style="width:44%"></i></div><span class="val">44%</span></div>
+            <div class="hbar"><span class="lab">线段树</span><div class="bar"><i style="width:21%"></i></div><span class="val">21%</span></div>
+          </div>
+        </section>
+
+        <section class="panel" style="padding:16px 18px">
+          <div class="toolbar" style="margin-bottom:12px"><h2 style="margin:0;font-size:14px">难度分布</h2><span class="spacer"></span><span class="hint">已通过 156 / 248</span></div>
+          <div class="hbars">
+            <div class="hbar"><span class="lab">简单</span><div class="bar"><i style="width:82%"></i></div><span class="val">76 / 92</span></div>
+            <div class="hbar"><span class="lab">中等</span><div class="bar"><i style="width:62%"></i></div><span class="val">73 / 118</span></div>
+            <div class="hbar"><span class="lab">困难</span><div class="bar"><i style="width:18%"></i></div><span class="val">7 / 38</span></div>
+          </div>
+        </section>
+      </div>
+
+      <aside style="display:flex;flex-direction:column;gap:14px">
+        <section class="panel side-card">
+          <h3>薄弱知识点</h3>
+          <a class="rel" href="problem.html"><span>二分边界：首尾位置</span><span class="n">3 次未过</span></a>
+          <a class="rel" href="problem.html"><span>二分答案：单调性证明</span><span class="n">2 次未过</span></a>
+          <a class="rel" href="note.html"><span>树形 DP 状态设计</span><span class="n">笔记未完成</span></a>
+          <a class="rel" href="review.html"><span>全部待复习 →</span><span class="mono">7</span></a>
+        </section>
+        <section class="panel side-card">
+          <h3>建议下一步</h3>
+          <p class="hint" style="margin:0 0 10px;line-height:1.75">先补「二分边界」：3 道相关错题都在同一处出错，复习后预计提升 4% 覆盖率。</p>
+          <a class="btn btn-outline" href="list.html" style="justify-content:center;width:100%">打开二分题单</a>
+        </section>
+        <section class="panel side-card">
+          <h3>知识点覆盖</h3>
+          <div class="rel"><span>算法</span><span class="n">78%</span></div>
+          <div class="rel"><span>数据结构</span><span class="n">64%</span></div>
+          <div class="rel"><span>C / C++</span><span class="n">71%</span></div>
+          <div class="rel"><span>数学</span><span class="n">52%</span></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>

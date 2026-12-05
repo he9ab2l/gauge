@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学习历史 · 学习统计 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="stats" data-crumb="学习历史" data-parent="学习统计">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="page-head">
+      <div>
+        <h1>学习历史</h1>
+        <p>提交、练习与时长记录 · 共 61 次提交</p>
+      </div>
+      <div class="seg" aria-label="范围"><button aria-pressed="true">本周</button><button aria-pressed="false">本月</button><button aria-pressed="false">全部</button></div>
+    </div>
+
+    <div class="two-col" style="grid-template-columns:minmax(0,1fr) 320px">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <section class="panel" style="padding:16px 18px">
+          <div class="toolbar" style="margin-bottom:10px">
+            <h2 style="margin:0;font-size:14px">提交记录</h2>
+            <span class="spacer"></span>
+            <select class="select" aria-label="结果"><option>全部结果</option><option>通过</option><option>错误</option><option>超时</option></select>
+          </div>
+          <div class="qrow head" style="grid-template-columns:92px minmax(0,1fr) 68px 54px 62px 62px 24px;padding-left:0;padding-right:0;border-radius:0;background:transparent">
+            <span>时间</span><span>题目</span><span>语言</span><span>结果</span><span>耗时</span><span>内存</span><span></span>
+          </div>
+          <div class="qrow" style="grid-template-columns:92px minmax(0,1fr) 68px 54px 62px 62px 24px;padding-left:0;padding-right:0">
+            <span class="qid">今天 09:12</span><span class="qtitle"><a href="problem.html">34. 首尾位置</a></span><span class="qid">C++17</span><span class="pass" style="color:var(--ok)">通过</span><span class="pass">0.3 ms</span><span class="pass">3.1 MB</span><a class="hint" href="problem.html">↗</a>
+          </div>
+          <div class="qrow" style="grid-template-columns:92px minmax(0,1fr) 68px 54px 62px 62px 24px;padding-left:0;padding-right:0">
+            <span class="qid">今天 08:58</span><span class="qtitle"><a href="problem.html">34. 首尾位置</a></span><span class="qid">C++17</span><span class="pass" style="color:var(--err)">错误</span><span class="pass">0.2 ms</span><span class="pass">3.1 MB</span><a class="hint" href="problem.html">↗</a>
+          </div>
+          <div class="qrow" style="grid-template-columns:92px minmax(0,1fr) 68px 54px 62px 62px 24px;padding-left:0;padding-right:0">
+            <span class="qid">昨天 21:40</span><span class="qtitle"><a href="problem.html">153. 旋转数组最小值</a></span><span class="qid">C++17</span><span class="pass" style="color:var(--warn)">超时</span><span class="pass">2.0 s</span><span class="pass">3.4 MB</span><a class="hint" href="problem.html">↗</a>
+          </div>
+          <div class="qrow" style="grid-template-columns:92px minmax(0,1fr) 68px 54px 62px 62px 24px;padding-left:0;padding-right:0">
+            <span class="qid">昨天 20:11</span><span class="qtitle"><a href="problem.html">153. 旋转数组最小值</a></span><span class="qid">C++17</span><span class="pass" style="color:var(--ok)">通过</span><span class="pass">0.3 ms</span><span class="pass">3.2 MB</span><a class="hint" href="problem.html">↗</a>
+          </div>
+          <div class="qrow" style="grid-template-columns:92px minmax(0,1fr) 68px 54px 62px 62px 24px;padding-left:0;padding-right:0">
+            <span class="qid">12-04 22:03</span><span class="qtitle"><a href="problem.html">704. 二分查找</a></span><span class="qid">C++17</span><span class="pass" style="color:var(--ok)">通过</span><span class="pass">0.1 ms</span><span class="pass">2.8 MB</span><a class="hint" href="problem.html">↗</a>
+          </div>
+          <div class="qrow" style="grid-template-columns:92px minmax(0,1fr) 68px 54px 62px 62px 24px;padding-left:0;padding-right:0">
+            <span class="qid">12-04 21:47</span><span class="qtitle"><a href="problem.html">875. 爱吃香蕉的珂珂</a></span><span class="qid">C++17</span><span class="pass" style="color:var(--err)">错误</span><span class="pass">0.4 ms</span><span class="pass">3.0 MB</span><a class="hint" href="problem.html">↗</a>
+          </div>
+          <div class="pager" style="padding-left:0;padding-right:0"><span>第 1–6 条，共 61 条</span><nav><a href="#" aria-current="page">1</a><a href="#">2</a><a href="#">…</a><a href="#">11</a></nav></div>
+        </section>
+
+        <section class="panel" style="padding:16px 18px">
+          <div class="toolbar" style="margin-bottom:12px"><h2 style="margin:0;font-size:14px">每日练习时长</h2><span class="spacer"></span><div class="legend"><span><i></i>本周</span><span class="muted"><i></i>上周</span></div></div>
+          <svg class="chart" viewBox="0 0 660 150" role="img" aria-label="本周与上周每日时长对比">
+            <line class="grid" x1="0" y1="120" x2="660" y2="120"/>
+            <rect class="col" x="20" y="70" width="26" height="50" rx="2"/>
+            <rect class="col on" x="54" y="55" width="26" height="65" rx="2"/>
+            <rect class="col" x="112" y="80" width="26" height="40" rx="2"/>
+            <rect class="col on" x="146" y="40" width="26" height="80" rx="2"/>
+            <rect class="col" x="204" y="60" width="26" height="60" rx="2"/>
+            <rect class="col on" x="238" y="75" width="26" height="45" rx="2"/>
+            <rect class="col" x="296" y="90" width="26" height="30" rx="2"/>
+            <rect class="col on" x="330" y="95" width="26" height="25" rx="2"/>
+            <rect class="col" x="388" y="50" width="26" height="70" rx="2"/>
+            <rect class="col on" x="422" y="70" width="26" height="50" rx="2"/>
+            <rect class="col" x="480" y="75" width="26" height="45" rx="2"/>
+            <rect class="col on" x="514" y="60" width="26" height="60" rx="2"/>
+            <rect class="col" x="572" y="65" width="26" height="55" rx="2"/>
+            <rect class="col on" x="606" y="85" width="26" height="35" rx="2"/>
+            <text class="axis" x="34" y="136">一</text><text class="axis" x="126" y="136">二</text><text class="axis" x="218" y="136">三</text><text class="axis" x="310" y="136">四</text><text class="axis" x="402" y="136">五</text><text class="axis" x="494" y="136">六</text><text class="axis" x="586" y="136">日</text>
+          </svg>
+        </section>
+      </div>
+
+      <aside style="display:flex;flex-direction:column;gap:14px">
+        <section class="panel side-card">
+          <h3>阶段对比</h3>
+          <div class="rel"><span>学习时长</span><span class="n">6.2h / 4.1h</span></div>
+          <div class="rel"><span>完成题目</span><span class="n">9 / 4</span></div>
+          <div class="rel"><span>提交次数</span><span class="n">21 / 18</span></div>
+          <div class="rel"><span>一次通过率</span><span class="n">43% / 28%</span></div>
+          <p class="hint" style="margin:10px 0 0">左侧为本周期，右侧为上一周期。</p>
+        </section>
+        <section class="panel side-card">
+          <h3>累计</h3>
+          <div class="rel"><span>总学习时长</span><span class="n">148 h</span></div>
+          <div class="rel"><span>总提交</span><span class="n">612</span></div>
+          <div class="rel"><span>活跃天数</span><span class="n">78 / 126</span></div>
+          <div class="rel"><span>最长连续</span><span class="n">9 天</span></div>
+        </section>
+        <section class="panel side-card">
+          <h3>记录</h3>
+          <a class="recent-item" href="note.html"><span>笔记更新</span><span class="mono">2 天前</span></a>
+          <a class="recent-item" href="workspace-editor.html"><span>工作空间打开</span><span class="mono">今天</span></a>
+          <a class="recent-item" href="list.html"><span>完成题单「动态规划阶梯」</span><span class="mono">11-20</span></a>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>

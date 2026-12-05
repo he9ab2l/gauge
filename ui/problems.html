@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>算法题库 · Gauge</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-page="problems" data-crumb="算法题库">
+<aside class="sidebar" id="sidebar"></aside>
+<div class="main">
+  <header class="topbar" id="topbar"></header>
+  <main class="content">
+    <div class="page-head">
+      <div>
+        <h1>算法题库</h1>
+        <p>248 题 · 已通过 156 · 本周新增 5</p>
+      </div>
+      <div class="toolbar">
+        <a class="btn btn-outline" href="lists.html">题单</a>
+        <button class="btn btn-primary">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V8M10 20V4M16 20v-9M22 20H2"/></svg>
+          继续上次
+        </button>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div class="toolbar" style="margin-bottom:10px">
+          <label class="field" style="flex:1 1 190px;max-width:260px">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="按标题、题号或标签搜索">
+          </label>
+          <div class="chips">
+            <button class="chip" aria-pressed="true">全部</button>
+            <button class="chip">简单 <span class="n">92</span></button>
+            <button class="chip">中等 <span class="n">118</span></button>
+            <button class="chip">困难 <span class="n">38</span></button>
+          </div>
+          <span class="spacer"></span>
+          <select class="select" aria-label="分类"><option>全部分类</option><option>二分查找</option><option>图论</option><option>动态规划</option><option>字符串</option></select>
+          <select class="select" aria-label="状态"><option>全部状态</option><option>未开始</option><option>尝试过</option><option>已通过</option><option>收藏</option></select>
+        </div>
+
+        <section class="panel" style="padding:0;overflow:hidden">
+          <div class="qrow head">
+            <span></span><span>题号</span><span>题目</span><span>难度</span><span>标签</span><span style="text-align:right">通过率</span><span style="text-align:right">最近</span>
+          </div>
+          <div class="qrow">
+            <span class="done-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+            <span class="qid">704</span>
+            <span class="qtitle"><a href="problem.html">二分查找</a></span>
+            <span class="diff easy">简单</span>
+            <span class="qtags"><i class="tag">数组</i><i class="tag">二分</i></span>
+            <span class="pass" style="text-align:right">62.4%</span>
+            <span class="pass" style="text-align:right">2 天前</span>
+          </div>
+          <div class="qrow">
+            <span class="done-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+            <span class="qid">34</span>
+            <span class="qtitle"><a href="problem.html">在排序数组中查找元素的第一个和最后一个位置</a></span>
+            <span class="diff mid">中等</span>
+            <span class="qtags"><i class="tag">二分</i><i class="tag">边界</i></span>
+            <span class="pass" style="text-align:right">45.1%</span>
+            <span class="pass" style="text-align:right">2 天前</span>
+          </div>
+          <div class="qrow">
+            <span class="done-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+            <span class="qid">33</span>
+            <span class="qtitle"><a href="problem.html">搜索旋转排序数组</a></span>
+            <span class="diff mid">中等</span>
+            <span class="qtags"><i class="tag">二分</i><i class="tag">数组</i></span>
+            <span class="pass" style="text-align:right">43.8%</span>
+            <span class="pass" style="text-align:right">3 天前</span>
+          </div>
+          <div class="qrow">
+            <span class="todo-ico"></span>
+            <span class="qid">153</span>
+            <span class="qtitle"><a href="problem.html">寻找旋转排序数组中的最小值</a></span>
+            <span class="diff mid">中等</span>
+            <span class="qtags"><i class="tag">二分</i></span>
+            <span class="pass" style="text-align:right">56.9%</span>
+            <span class="pass" style="text-align:right">3 天前</span>
+          </div>
+          <div class="qrow">
+            <span class="todo-ico"></span>
+            <span class="qid">4</span>
+            <span class="qtitle"><a href="problem.html">寻找两个正序数组的中位数</a></span>
+            <span class="diff hard">困难</span>
+            <span class="qtags"><i class="tag">二分</i><i class="tag">分治</i></span>
+            <span class="pass" style="text-align:right">41.2%</span>
+            <span class="pass" style="text-align:right">上周</span>
+          </div>
+          <div class="qrow">
+            <span class="todo-ico"></span>
+            <span class="qid">875</span>
+            <span class="qtitle"><a href="problem.html">爱吃香蕉的珂珂</a></span>
+            <span class="diff mid">中等</span>
+            <span class="qtags"><i class="tag">二分答案</i></span>
+            <span class="pass" style="text-align:right">48.6%</span>
+            <span class="pass" style="text-align:right">上周</span>
+          </div>
+          <div class="qrow">
+            <span class="done-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+            <span class="qid">278</span>
+            <span class="qtitle"><a href="problem.html">第一个错误的版本</a></span>
+            <span class="diff easy">简单</span>
+            <span class="qtags"><i class="tag">二分</i></span>
+            <span class="pass" style="text-align:right">45.0%</span>
+            <span class="pass" style="text-align:right">上周</span>
+          </div>
+          <div class="pager">
+            <span>第 1–7 条，共 248 条</span>
+            <nav aria-label="分页">
+              <a href="#" aria-current="page">1</a><a href="#">2</a><a href="#">3</a><a href="#">…</a><a href="#">36</a>
+            </nav>
+          </div>
+        </section>
+      </div>
+
+      <aside style="display:flex;flex-direction:column;gap:14px">
+        <section class="panel side-card">
+          <h3>最近练习</h3>
+          <a class="recent-item" href="problem.html"><span>704 · 二分查找</span><span class="mono">2 天前</span></a>
+          <a class="recent-item" href="problem.html"><span>34 · 首尾位置</span><span class="mono">2 天前</span></a>
+          <a class="recent-item" href="problem.html"><span>33 · 旋转数组</span><span class="mono">3 天前</span></a>
+          <a class="recent-item" href="problem.html"><span>153 · 最小值</span><span class="mono">3 天前</span></a>
+        </section>
+        <section class="panel side-card">
+          <h3>题单</h3>
+          <a class="recent-item" href="list.html"><span>二分查找 20 题</span><span class="mono">12/20</span></a>
+          <a class="recent-item" href="list.html"><span>图论入门</span><span class="mono">5/14</span></a>
+          <a class="recent-item" href="list.html"><span>面试高频 50</span><span class="mono">31/50</span></a>
+          <div style="margin-top:8px"><a class="hint" href="lists.html">查看全部题单 →</a></div>
+        </section>
+        <section class="panel side-card">
+          <h3>今日目标</h3>
+          <div style="display:flex;align-items:baseline;gap:6px;margin-bottom:8px">
+            <span class="metric" style="font-size:20px">2</span><span class="hint">/ 4 题</span>
+          </div>
+          <div class="bar"><i style="width:50%"></i></div>
+          <p class="hint" style="margin:8px 0 0">再完成 2 题即可达到本周目标</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+<nav class="bottomnav" id="bottomnav" aria-label="底部导航"></nav>
+<script src="assets/shell.js"></script>
+</body>
+</html>
