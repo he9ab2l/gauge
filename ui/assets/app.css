@@ -1,5 +1,4 @@
-/* app.css — 外壳 + 概览页（原型第 1 步） */
-@import url("tokens.css");
+/* app.css — 外壳与全站组件样式（tokens.css 由各页面 <link> 引入） */
 
 * { box-sizing: border-box; }
 
@@ -261,6 +260,9 @@ svg { display: block; flex: none; }
 .metric { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .metric small { font-size: 12px; font-weight: 500; color: var(--text-3); margin-left: 3px; letter-spacing: 0; }
 .metric-label { margin-top: 2px; font-size: 12px; color: var(--text-2); display: flex; align-items: center; gap: 6px; }
+.sub { margin-top: 2px; font-size: 12px; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.sub.ok { color: var(--ok); }
+.sub.warn { color: var(--warn); }
 .trend { font-size: 11px; color: var(--ok); }
 .trend.down { color: var(--err); }
 
@@ -285,17 +287,6 @@ svg { display: block; flex: none; }
 .row-dim { color: var(--text-2); font-size: 12.5px; }
 .row-time { color: var(--text-3); font-size: 12px; text-align: right; font-variant-numeric: tabular-nums; }
 
-.tag {
-  display: inline-flex;
-  align-items: center;
-  height: 20px;
-  padding: 0 7px;
-  border-radius: var(--r-xs);
-  font-size: 11.5px;
-  font-weight: 500;
-  background: var(--surface-3);
-  color: var(--text-2);
-}
 .tag-ok { background: color-mix(in srgb, var(--ok) 12%, var(--surface)); color: var(--ok); }
 .tag-err { background: color-mix(in srgb, var(--err) 12%, var(--surface)); color: var(--err); }
 .tag-run { background: color-mix(in srgb, var(--info) 12%, var(--surface)); color: var(--info); }
@@ -342,9 +333,9 @@ svg { display: block; flex: none; }
 /* ---------- 响应式 ---------- */
 .bottomnav { display: none; }
 
-@media (max-width: 980px) {
+@media (max-width: 900px) {
   body { grid-template-columns: 1fr; }
-  .sidebar { display: none; }
+  body:not(.ws) .sidebar { display: none; }
   .content { padding: 18px 16px 84px; }
   .topbar { padding: 0 16px; }
   .search { min-width: 0; width: 34px; padding: 0; justify-content: center; }
@@ -750,6 +741,7 @@ body.ws .topbar .topbar-actions { margin-left: auto; }
   .runbar select:nth-of-type(2) { display: none; }
   .runbar .save-state { display: none; }
   .runbar .btn { padding: 0 9px; }
+  body.ws .topbar-actions { display: none; }
   .edtabs, .dockhead, .statusbar { overflow-x: auto; white-space: nowrap; }
   .statusbar { gap: 10px; }
 }
@@ -780,8 +772,12 @@ body.ws .topbar .topbar-actions { margin-left: auto; }
 }
 
 /* ================= 题库 ================= */
-.two-col { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; align-items: start; }
-@media (max-width: 1000px) { .two-col { grid-template-columns: minmax(0, 1fr); } }
+.two-col {
+  display: grid;
+  grid-template-columns: var(--tc, minmax(0, 1fr) var(--tw, 300px));
+  gap: 18px; align-items: start;
+}
+@media (max-width: 900px) { .two-col { grid-template-columns: minmax(0, 1fr); } }
 
 .qtable { display: flex; flex-direction: column; }
 .qrow {
@@ -935,7 +931,7 @@ thead, .thead { display: contents; }
 .lcard p { margin: 0; font-size: 12.5px; color: var(--text-3); line-height: 1.65; }
 .lcard .foot { margin-top: 4px; display: flex; align-items: center; gap: 10px; font-size: 11.5px; color: var(--text-3); }
 .lcard .foot .bar { flex: 1; }
-@media (max-width: 800px) { .lcards { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .lcards { grid-template-columns: 1fr; } }
 
 /* ================= 统计 ================= */
 .chart { width: 100%; height: auto; display: block; }
@@ -975,13 +971,11 @@ thead, .thead { display: contents; }
 .input:focus { outline: 0; border-color: var(--line-strong); }
 .input.w240 { width: 240px; }
 .input.w120 { width: 120px; }
-@media (max-width: 860px) {
+@media (max-width: 900px) {
   .setgrid { grid-template-columns: 1fr; }
   .setnav { position: static; flex-direction: row; overflow-x: auto; }
   .setnav a { white-space: nowrap; }
   .formrow { grid-template-columns: 1fr; gap: 8px; }
-}
-@media (max-width: 900px) {
   .solvecase .dockbody { grid-template-columns: 1fr; }
   .solvecase .dockcase { border-right: 0; border-bottom: 1px solid var(--line); }
   .solvecase .outpane { min-height: 96px; }

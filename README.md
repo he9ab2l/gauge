@@ -46,7 +46,9 @@ docs/
 ## 约定
 
 - 颜色只用 `tokens.css` 的变量；强调色为暖陶土 `--accent:#B4553A`，不引入第二个彩色。
-- 页面骨架统一引用 `assets/shell.js`，靠 `<body data-page data-crumb data-parent>` 驱动标题与高亮。
+- 每页显式 `<link>` 引入 `assets/tokens.css` 与 `assets/app.css`（app.css 不再 @import tokens，避免同页解析两遍），再引 `assets/shell.js`，靠 `<body data-page data-crumb data-parent>` 驱动标题与高亮。
 - 全站等宽字体用于题号、代码、时间；其余用系统无衬线。
-- 断点：1100px 收掉调试辅助栏，900px 单列，760px 隐藏侧栏并显示底部导航。
+- 断点只有三档：1100px 收掉调试辅助栏（工作空间左树收窄）、900px 主体单列并隐藏侧栏、显示底部导航、760px 工作空间压成单列、工具栏换行。
+- 除落地页与工作空间编辑器外，所有页面都挂 `<nav class="bottomnav" id="bottomnav">`：900px 以下侧栏被隐藏，底部导航是窄屏唯一入口。
+- 落地页恒为浅色，不参与主题切换（主题开关只在 app.css 外壳里）。
 - 落地页不复用侧栏骨架：`body.landing` 把 app.css 的 220px 网格覆盖成一列，类名加 `l` 前缀（`.lrow`、`.lbrand`）避免与表格 `.row`、侧栏 `.brand` 冲突。
